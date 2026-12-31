@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "615328821815",
+    "project_id": "voice-intelligent-scheduler",
+    "storage_bucket": "voice-intelligent-scheduler.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:615328821815:android:b1fde1e6cfb9f671f805b2",
+        "android_client_info": {
+          "package_name": "com.example.voice_scheduler"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBmq58ydZNPBxm803gYlMQ5zs7EuyksURU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
