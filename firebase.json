@@ -1,1 +1,40 @@
-{"flutter":{"platforms":{"android":{"default":{"projectId":"voice-intelligent-scheduler","appId":"1:615328821815:android:b1fde1e6cfb9f671f805b2","fileOutput":"android/app/google-services.json"}},"dart":{"lib/firebase_options.dart":{"projectId":"voice-intelligent-scheduler","configurations":{"android":"1:615328821815:android:b1fde1e6cfb9f671f805b2","ios":"1:615328821815:ios:e489e279cdc67eb8f805b2","macos":"1:615328821815:ios:e489e279cdc67eb8f805b2","web":"1:615328821815:web:e968c684c19dcdeff805b2","windows":"1:615328821815:web:f0af1fea6fe4d01ef805b2"}}}}}}
+
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "voice-intelligent-scheduler",
+          "appId": "1:615328821815:android:b1fde1e6cfb9f671f805b2",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "voice-intelligent-scheduler",
+          "configurations": {
+            "android": "1:615328821815:android:b1fde1e6cfb9f671f805b2",
+            "ios": "1:615328821815:ios:e489e279cdc67eb8f805b2",
+            "macos": "1:615328821815:ios:e489e279cdc67eb8f805b2",
+            "web": "1:615328821815:web:e968c684c19dcdeff805b2",
+            "windows": "1:615328821815:web:f0af1fea6fe4d01ef805b2"
+          }
+        }
+      }
+    }
+  },
+  "hosting": {
+    "public": "build/web",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ],
+    "rewrites": [
+      {
+        "source": "**",
+        "destination": "/index.html"
+      }
+    ]
+  }
+}
